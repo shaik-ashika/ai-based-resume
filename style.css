@@ -1,0 +1,152 @@
+/* TALENTLENS PROFESSIONAL DASHBOARD */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f3f5fb;
+    color: #26334d;
+    padding: 35px;
+}
+
+/* HEADINGS */
+
+h1 {
+    background: linear-gradient(120deg, #3448a5, #7955d9);
+    color: white;
+    padding: 28px;
+    border-radius: 14px;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+h2 {
+    color: #3448a5;
+    margin: 25px 0 18px;
+}
+
+h3 {
+    margin-bottom: 15px;
+    color: #3448a5;
+}
+
+/* DASHBOARD SECTIONS */
+
+section {
+    background: white;
+    padding: 25px;
+    margin: 22px 0;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(40, 50, 90, 0.07);
+}
+
+/* STATISTICS */
+
+section:first-of-type p {
+    display: inline-block;
+    background: #f0efff;
+    padding: 20px;
+    margin: 8px;
+    border-radius: 10px;
+    font-weight: 600;
+    color: #5144a5;
+}
+
+/* BUTTONS */
+
+button {
+    background: linear-gradient(120deg, #4657c8, #7955d9);
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    margin: 8px 5px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(70, 87, 200, 0.25);
+}
+
+/* TABLES */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    background: white;
+}
+
+th {
+    background: #4657b8;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #e8eaf2;
+}
+
+tr:hover td {
+    background: #f7f7ff;
+}
+
+/* FORM */
+
+form {
+    margin-top: 20px;
+}
+
+input {
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #d7dbea;
+    border-radius: 7px;
+    font-size: 14px;
+    max-width: 100%;
+}
+
+input:focus {
+    outline: 2px solid #a5a4f5;
+}
+
+/* SHORTLIST AND DELETE BUTTONS */
+
+.shortlist-btn {
+    background: #168b69;
+}
+
+.delete-btn {
+    background: #dc4757;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    section {
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 450px;
+    }
+}
